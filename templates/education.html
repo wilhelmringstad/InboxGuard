@@ -1,0 +1,345 @@
+{% extends "base.html" %}
+{% block title %}InboxGuard — Education{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">Education</h1>
+    <p class="lead text-muted">
+        Why phishing happens, what it can cost you, and how to recover if you fall for it
+    </p>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+
+        <!-- Why phishing exists -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-question-circle me-2"></i> Why Do People Send Phishing Emails?
+            </h2>
+            <div class="card p-4 mb-3">
+                <p class="mb-3">
+                    Phishing is one of the cheapest and most effective forms of cybercrime.
+                    A single email costs almost nothing to send, but the payoff for the
+                    attacker can be enormous. Most phishing campaigns are driven by a
+                    handful of motives:
+                </p>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="d-flex">
+                            <i class="bi bi-cash-coin display-6 text-accent me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Financial gain</h6>
+                                <p class="text-muted small mb-0">
+                                    Stolen credit cards, bank logins, gift cards and
+                                    cryptocurrency are sold on dark-web markets or used
+                                    directly to drain accounts.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex">
+                            <i class="bi bi-key display-6 text-accent me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Credential theft</h6>
+                                <p class="text-muted small mb-0">
+                                    Email and password combinations are reused across
+                                    sites. One stolen login often unlocks dozens of
+                                    other accounts.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex">
+                            <i class="bi bi-bug display-6 text-accent me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Malware delivery</h6>
+                                <p class="text-muted small mb-0">
+                                    Attachments and links install ransomware, keyloggers
+                                    or remote-access tools that give attackers full
+                                    control of the device.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex">
+                            <i class="bi bi-building display-6 text-accent me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Corporate espionage</h6>
+                                <p class="text-muted small mb-0">
+                                    Targeted "spear phishing" against employees is used
+                                    to steal trade secrets, customer data, or money via
+                                    fake invoices (CEO fraud).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex">
+                            <i class="bi bi-flag display-6 text-accent me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Political &amp; state-sponsored</h6>
+                                <p class="text-muted small mb-0">
+                                    Government-backed groups use phishing to surveil
+                                    activists, journalists, and rival nations.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex">
+                            <i class="bi bi-people display-6 text-accent me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Identity theft</h6>
+                                <p class="text-muted small mb-0">
+                                    Personal data (name, address, ID numbers) is used to
+                                    open loans, file fake tax returns or impersonate
+                                    victims online.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consequences -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-exclamation-triangle me-2"></i> Consequences of Falling for Phishing
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <i class="bi bi-wallet2 display-5 text-danger mb-3"></i>
+                        <h5>Financial loss</h5>
+                        <p class="text-muted small mb-0">
+                            Drained bank accounts, fraudulent loans taken in your name,
+                            unauthorized purchases, and stolen cryptocurrency. Recovery
+                            from banks is not always guaranteed — especially if you
+                            "voluntarily" entered your details.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <i class="bi bi-person-x display-5 text-danger mb-3"></i>
+                        <h5>Identity theft</h5>
+                        <p class="text-muted small mb-0">
+                            Criminals use your personal data to open accounts, sign
+                            contracts, and commit crimes in your name. Cleaning up the
+                            mess can take months or years.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <i class="bi bi-lock display-5 text-danger mb-3"></i>
+                        <h5>Account takeover</h5>
+                        <p class="text-muted small mb-0">
+                            Once an attacker has your email password, they can reset
+                            every other account linked to that inbox — social media,
+                            shopping, banking, work systems.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <i class="bi bi-hdd-network display-5 text-danger mb-3"></i>
+                        <h5>Ransomware &amp; data loss</h5>
+                        <p class="text-muted small mb-0">
+                            Malicious attachments can encrypt every file on your
+                            computer (and sometimes the entire company network),
+                            demanding payment to release them.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <i class="bi bi-briefcase display-5 text-danger mb-3"></i>
+                        <h5>Job &amp; reputation impact</h5>
+                        <p class="text-muted small mb-0">
+                            Falling for a phishing email at work can lead to data
+                            breaches, lawsuits and disciplinary action. Companies have
+                            been fined millions over a single click.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <i class="bi bi-emoji-frown display-5 text-danger mb-3"></i>
+                        <h5>Emotional toll</h5>
+                        <p class="text-muted small mb-0">
+                            Victims often report shame, anxiety and loss of trust in
+                            digital tools. Remember: phishing works because it is
+                            <em>designed</em> to fool smart people.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What to do if it happened -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-life-preserver me-2"></i> What to Do If You Fell for It
+            </h2>
+            <p class="text-muted mb-4">
+                Speed matters. The first hour after a phishing incident is the most
+                important — every minute the attacker has uninterrupted access makes
+                the damage worse. Work through these steps in order.
+            </p>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <div class="step-number">1</div>
+                        <i class="bi bi-wifi-off display-5 text-accent mb-3"></i>
+                        <h5>Disconnect the device</h5>
+                        <p class="text-muted small mb-0">
+                            If you clicked a link or opened an attachment, disconnect
+                            from Wi-Fi and unplug network cables to stop malware from
+                            spreading or sending data out.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <div class="step-number">2</div>
+                        <i class="bi bi-key-fill display-5 text-accent mb-3"></i>
+                        <h5>Change passwords</h5>
+                        <p class="text-muted small mb-0">
+                            Change the password for the affected account
+                            <strong>and</strong> for any account that uses the same
+                            password. Start with your primary email — it controls
+                            password resets for everything else.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <div class="step-number">3</div>
+                        <i class="bi bi-shield-lock display-5 text-accent mb-3"></i>
+                        <h5>Turn on 2-factor auth</h5>
+                        <p class="text-muted small mb-0">
+                            Enable two-factor authentication (2FA) on email, banking,
+                            and social accounts — preferably with an authenticator app
+                            (Authy, Google Authenticator) rather than SMS.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <div class="step-number">4</div>
+                        <i class="bi bi-bank display-5 text-accent mb-3"></i>
+                        <h5>Contact your bank</h5>
+                        <p class="text-muted small mb-0">
+                            If financial details were shared, call your bank
+                            immediately to freeze cards and watch for unusual
+                            transactions. Most banks have a 24/7 fraud line.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <div class="step-number">5</div>
+                        <i class="bi bi-shield-check display-5 text-accent mb-3"></i>
+                        <h5>Scan for malware</h5>
+                        <p class="text-muted small mb-0">
+                            Run a full antivirus scan (Windows Defender, Malwarebytes
+                            or similar). For severe infections, reinstall the operating
+                            system from a clean source.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <div class="step-number">6</div>
+                        <i class="bi bi-megaphone display-5 text-accent mb-3"></i>
+                        <h5>Report it</h5>
+                        <p class="text-muted small mb-0">
+                            Report to your IT department (if a work account), your
+                            email provider's "report phishing" button, and to the
+                            police or national cybercrime authority. See contacts
+                            below.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <div class="step-number">7</div>
+                        <i class="bi bi-people-fill display-5 text-accent mb-3"></i>
+                        <h5>Warn your contacts</h5>
+                        <p class="text-muted small mb-0">
+                            If your email was compromised, the attacker may now be
+                            sending phishing emails to your contacts. Let friends,
+                            family and colleagues know not to trust messages from you
+                            until further notice.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 step-card">
+                        <div class="step-number">8</div>
+                        <i class="bi bi-eye display-5 text-accent mb-3"></i>
+                        <h5>Monitor going forward</h5>
+                        <p class="text-muted small mb-0">
+                            Watch your bank statements, email login history, and
+                            credit reports for the next several months. Sign up for
+                            "have I been pwned"-style alerts to be notified of future
+                            leaks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reporting contacts -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-telephone me-2"></i> Where to Report Phishing
+            </h2>
+            <div class="card p-4">
+                <ul class="mb-0">
+                    <li class="mb-2"><strong>Norway:</strong> Report to <a href="https://www.politiet.no" target="_blank" rel="noopener">politiet.no</a> and <a href="https://nettvett.no" target="_blank" rel="noopener">nettvett.no</a>. Forward suspicious emails to <code>post@nettvett.no</code>.</li>
+                    <li class="mb-2"><strong>EU:</strong> Most member states have a national CERT — find yours at <a href="https://www.enisa.europa.eu" target="_blank" rel="noopener">enisa.europa.eu</a>.</li>
+                    <li class="mb-2"><strong>UK:</strong> Forward suspicious emails to <code>report@phishing.gov.uk</code>.</li>
+                    <li class="mb-2"><strong>USA:</strong> Forward to <code>reportphishing@apwg.org</code> and report to the FTC at <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a>.</li>
+                    <li class="mb-0"><strong>Email providers:</strong> Gmail, Outlook and Yahoo all have a "Report phishing" button — use it. This trains their filters and helps protect other users.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Prevention -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-shield-shaded me-2"></i> Build Long-Term Habits
+            </h2>
+            <div class="card p-4">
+                <ul class="mb-0">
+                    <li class="mb-2"><strong>Use a password manager</strong> — unique passwords for every site mean a single breach can't cascade.</li>
+                    <li class="mb-2"><strong>Turn on 2FA everywhere</strong> — even stolen passwords become useless without the second factor.</li>
+                    <li class="mb-2"><strong>Keep software updated</strong> — most malware exploits known vulnerabilities that patches have already fixed.</li>
+                    <li class="mb-2"><strong>Slow down before clicking</strong> — phishing relies on urgency. A 30-second pause is your best defense.</li>
+                    <li class="mb-2"><strong>Verify out-of-band</strong> — if a "bank" or "boss" sends an unexpected request, call them on a known number to confirm.</li>
+                    <li class="mb-0"><strong>Practice with simulations</strong> — try the <a href="{{ url_for('training') }}">Training</a> page to sharpen your eye for red flags.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <div class="text-center mt-5">
+            <a href="{{ url_for('scanner') }}" class="btn btn-accent btn-lg me-2">
+                <i class="bi bi-shield-check me-1"></i> Try the Scanner
+            </a>
+            <a href="{{ url_for('training') }}" class="btn btn-outline-secondary btn-lg">
+                <i class="bi bi-mortarboard me-1"></i> Practice with Training
+            </a>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

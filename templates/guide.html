@@ -1,0 +1,273 @@
+{% extends "base.html" %}
+{% block title %}InboxGuard — How It Works{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">How It Works</h1>
+    <p class="lead text-muted">
+        A simple guide to scanning emails and spotting phishing attempts
+    </p>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+
+        <!-- Step-by-step guide -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-list-ol me-2"></i> Step by Step
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 text-center step-card">
+                        <div class="step-number">1</div>
+                        <i class="bi bi-envelope-open display-5 text-accent mb-3"></i>
+                        <h5>Open the Suspicious Email</h5>
+                        <p class="text-muted small mb-0">
+                            Open the email you want to check. Click on the sender's name
+                            to reveal the full email address — this is often the easiest
+                            way to spot phishing.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 text-center step-card">
+                        <div class="step-number">2</div>
+                        <i class="bi bi-camera display-5 text-accent mb-3"></i>
+                        <h5>Take a Screenshot or Copy Text</h5>
+                        <p class="text-muted small mb-0">
+                            Take a screenshot of the email (see instructions below) or
+                            select and copy the email text to your clipboard.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 text-center step-card">
+                        <div class="step-number">3</div>
+                        <i class="bi bi-upload display-5 text-accent mb-3"></i>
+                        <h5>Upload or Paste</h5>
+                        <p class="text-muted small mb-0">
+                            Go to the <a href="{{ url_for('scanner') }}">Scanner</a> page.
+                            Upload your screenshot or paste the email text and sender address
+                            into the form fields.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card p-4 h-100 text-center step-card">
+                        <div class="step-number">4</div>
+                        <i class="bi bi-shield-check display-5 text-accent mb-3"></i>
+                        <h5>Review the Results</h5>
+                        <p class="text-muted small mb-0">
+                            Click Analyze and review the risk score. Our AI will flag
+                            suspicious patterns and explain what to look out for.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screenshot instructions -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-camera me-2"></i> How to Take a Screenshot
+            </h2>
+
+            <div class="row g-4">
+                <!-- Windows -->
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h5 class="mb-3">
+                            <i class="bi bi-windows me-2 text-accent"></i> Windows
+                        </h5>
+                        <p class="text-muted small mb-3">
+                            <strong>Option 1 — Snipping Tool:</strong> Press <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> and select the area of the email.
+                        </p>
+                        <p class="text-muted small mb-2">
+                            <strong>Option 2 — Print Screen:</strong> Press <kbd>Print Screen</kbd> to capture the entire screen.
+                        </p>
+                        <ol class="text-muted small mb-0">
+                            <li>The screenshot is saved to your clipboard</li>
+                            <li>Open the Scanner and press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste it directly</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Mac -->
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h5 class="mb-3">
+                            <i class="bi bi-apple me-2 text-accent"></i> Mac
+                        </h5>
+                        <p class="text-muted small mb-3">
+                            <strong>Option 1 — Select area:</strong> Press <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>4</kbd> and drag to select.
+                        </p>
+                        <p class="text-muted small mb-2">
+                            <strong>Option 2 — To clipboard:</strong> Press <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>4</kbd> to copy a selection to clipboard.
+                        </p>
+                        <ol class="text-muted small mb-0">
+                            <li>Option 1 saves to Desktop — drag the file into the Scanner</li>
+                            <li>Option 2 copies to clipboard — press <kbd>Cmd</kbd> + <kbd>V</kbd> in the Scanner to paste</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- iPhone -->
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h5 class="mb-3">
+                            <i class="bi bi-phone me-2 text-accent"></i> iPhone / iPad
+                        </h5>
+                        <p class="text-muted small mb-2">
+                            <strong>Face ID models:</strong> Press <kbd>Side</kbd> + <kbd>Volume Up</kbd> at the same time.
+                        </p>
+                        <p class="text-muted small mb-2">
+                            <strong>Home button models:</strong> Press <kbd>Home</kbd> + <kbd>Side</kbd> at the same time.
+                        </p>
+                        <ol class="text-muted small mb-0">
+                            <li>Open the suspicious email in your mail app</li>
+                            <li>Take the screenshot</li>
+                            <li>Open InboxGuard in your browser and upload the image</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Android -->
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h5 class="mb-3">
+                            <i class="bi bi-android2 me-2 text-accent"></i> Android
+                        </h5>
+                        <p class="text-muted small mb-2">
+                            Press <kbd>Power</kbd> + <kbd>Volume Down</kbd> at the same time.
+                        </p>
+                        <ol class="text-muted small mb-0">
+                            <li>Open the suspicious email in your mail app</li>
+                            <li>Take the screenshot</li>
+                            <li>Open InboxGuard in your browser and upload the image</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Copy & Paste instructions -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-clipboard me-2"></i> How to Copy & Paste Email Text
+            </h2>
+
+            <div class="row g-4">
+                <!-- Windows -->
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h5 class="mb-3">
+                            <i class="bi bi-windows me-2 text-accent"></i> Windows
+                        </h5>
+                        <ol class="text-muted small mb-0">
+                            <li>Open the suspicious email</li>
+                            <li>Press <kbd>Ctrl</kbd> + <kbd>A</kbd> to select all the text</li>
+                            <li>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy it</li>
+                            <li>Go to the Scanner page and click in the Email Text field</li>
+                            <li>Press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste it</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Mac -->
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h5 class="mb-3">
+                            <i class="bi bi-apple me-2 text-accent"></i> Mac
+                        </h5>
+                        <ol class="text-muted small mb-0">
+                            <li>Open the suspicious email</li>
+                            <li>Press <kbd>Cmd</kbd> + <kbd>A</kbd> to select all the text</li>
+                            <li>Press <kbd>Cmd</kbd> + <kbd>C</kbd> to copy it</li>
+                            <li>Go to the Scanner page and click in the Email Text field</li>
+                            <li>Press <kbd>Cmd</kbd> + <kbd>V</kbd> to paste it</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- iPhone / iPad -->
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h5 class="mb-3">
+                            <i class="bi bi-phone me-2 text-accent"></i> iPhone / iPad
+                        </h5>
+                        <ol class="text-muted small mb-0">
+                            <li>Open the suspicious email</li>
+                            <li>Tap and hold on the text until a selection appears</li>
+                            <li>Tap <strong>Select All</strong>, then tap <strong>Copy</strong></li>
+                            <li>Go to the Scanner page and tap the Email Text field</li>
+                            <li>Tap and hold, then tap <strong>Paste</strong></li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Android -->
+                <div class="col-md-6">
+                    <div class="card p-4 h-100">
+                        <h5 class="mb-3">
+                            <i class="bi bi-android2 me-2 text-accent"></i> Android
+                        </h5>
+                        <ol class="text-muted small mb-0">
+                            <li>Open the suspicious email</li>
+                            <li>Tap and hold on the text until a selection appears</li>
+                            <li>Tap <strong>Select All</strong>, then tap <strong>Copy</strong></li>
+                            <li>Go to the Scanner page and tap the Email Text field</li>
+                            <li>Tap and hold, then tap <strong>Paste</strong></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How the AI works -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-cpu me-2"></i> How the AI Analysis Works
+            </h2>
+            <div class="card p-4">
+                <div class="row align-items-center">
+                    <div class="col-md-2 text-center mb-3 mb-md-0">
+                        <i class="bi bi-diagram-3 display-3 text-accent"></i>
+                    </div>
+                    <div class="col-md-10">
+                        <p class="mb-2">
+                            When you submit an email, our system sends it to an AI language model
+                            that has been trained to recognize phishing patterns. The AI:
+                        </p>
+                        <ul class="mb-0">
+                            <li>Checks the sender address for spoofing indicators</li>
+                            <li>Scans the email body for social engineering tactics</li>
+                            <li>Identifies suspicious links and urgency language</li>
+                            <li>Compares patterns against known phishing techniques</li>
+                            <li>Generates a risk score from 0-100 with a detailed explanation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-lightbulb me-2"></i> Tips for Spotting Phishing
+            </h2>
+            <div class="card p-4">
+                <ul class="mb-0">
+                    <li class="mb-2"><strong>Check the sender's email address</strong> — look for misspelled domains (e.g. <code>paypai.com</code> instead of <code>paypal.com</code>)</li>
+                    <li class="mb-2"><strong>Watch for urgency</strong> — phrases like "Act now!", "Your account will be deleted!", or "Verify within 24 hours" are red flags</li>
+                    <li class="mb-2"><strong>Hover over links before clicking</strong> — check if the URL actually goes where it claims to</li>
+                    <li class="mb-2"><strong>Be skeptical of unexpected attachments</strong> — especially .exe, .zip, or .doc files</li>
+                    <li class="mb-2"><strong>Look for generic greetings</strong> — "Dear Customer" instead of your actual name can be a sign</li>
+                    <li class="mb-0"><strong>When in doubt, go directly to the website</strong> — type the URL yourself instead of clicking a link in the email</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+</div>
+{% endblock %}

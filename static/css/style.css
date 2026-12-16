@@ -1,0 +1,576 @@
+/*
+ * InboxGuard — Custom Styles
+ * Light/dark theme with green accent (#2ecc71)
+ * Built on top of Bootstrap 5
+ */
+
+/* ===== CSS Variables — Dark Mode (default) ===== */
+:root,
+[data-bs-theme="dark"] {
+    --bg-primary: #0a1a1a;
+    --bg-card: #0f2620;
+    --bg-card-hover: #143028;
+    --bg-navbar: #0d1f1a;
+    --accent: #2ecc71;
+    --accent-hover: #27ae60;
+    --accent-glow: rgba(46, 204, 113, 0.15);
+    --danger: #e74c3c;
+    --warning: #f39c12;
+    --safe: #2ecc71;
+    --text-primary: #e8e8e8;
+    --text-muted: #8a9a95;
+    --border-color: #1a3a30;
+}
+
+/* ===== CSS Variables — Light Mode ===== */
+[data-bs-theme="light"] {
+    --bg-primary: #f4f6f5;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f0f5f2;
+    --bg-navbar: #ffffff;
+    --accent: #27ae60;
+    --accent-hover: #219a52;
+    --accent-glow: rgba(39, 174, 96, 0.1);
+    --danger: #e74c3c;
+    --warning: #f39c12;
+    --safe: #27ae60;
+    --text-primary: #1a2a22;
+    --text-muted: #5a6e65;
+    --border-color: #d4ddd8;
+}
+
+/* ===== Global ===== */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background-color: var(--bg-navbar);
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(10px);
+    padding: 0;
+}
+
+.navbar-brand {
+    padding: 0;
+}
+
+.navbar-logo {
+    height: 100px !important;
+    width: auto;
+    object-fit: contain;
+    transition: opacity 0.2s;
+    filter: drop-shadow(0 0 6px rgba(46, 204, 113, 0.2));
+}
+
+.navbar-brand:hover .navbar-logo {
+    opacity: 0.85;
+}
+
+/* Brand text next to logo icon */
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.brand-name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.brand-inbox {
+    color: var(--text-primary);
+}
+
+.brand-guard {
+    color: var(--accent);
+}
+
+.brand-tagline {
+    font-size: 0.7rem;
+    color: var(--accent);
+    letter-spacing: 2px;
+    margin-top: 3px;
+}
+
+.nav-link {
+    color: var(--text-muted) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--accent) !important;
+    background-color: var(--accent-glow);
+}
+
+/* Theme toggle button */
+#themeToggle {
+    color: var(--text-muted) !important;
+    font-size: 1.1rem;
+    padding: 0.5rem 0.75rem !important;
+    border: none;
+    transition: color 0.2s;
+}
+
+#themeToggle:hover {
+    color: var(--accent) !important;
+}
+
+/* Navbar toggler for mobile */
+.navbar-toggler {
+    border-color: var(--border-color);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(138,154,149,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ===== Cards ===== */
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: border-color 0.2s;
+}
+
+.card:hover {
+    border-color: rgba(46, 204, 113, 0.3);
+}
+
+/* ===== Accent Button ===== */
+.btn-accent {
+    background-color: var(--accent);
+    color: #000;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.2s;
+}
+
+.btn-accent:hover {
+    background-color: var(--accent-hover);
+    color: #000;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 20px var(--accent-glow);
+}
+
+.btn-accent:active {
+    transform: translateY(0);
+}
+
+.btn-accent:disabled {
+    opacity: 0.6;
+    transform: none;
+}
+
+.btn-outline-accent {
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    background: transparent;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.2s;
+}
+
+.btn-outline-accent:hover {
+    background-color: var(--accent);
+    color: #000;
+    box-shadow: 0 4px 20px var(--accent-glow);
+}
+
+/* ===== Form Controls ===== */
+.form-control {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.form-control::placeholder {
+    color: var(--text-muted);
+    opacity: 0.6;
+}
+
+.form-label {
+    color: var(--text-primary);
+}
+
+.form-text {
+    color: var(--text-muted);
+}
+
+/* ===== Upload Zone ===== */
+.upload-zone {
+    border: 2px dashed var(--border-color);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background-color: var(--bg-primary);
+}
+
+.upload-zone:hover,
+.upload-zone.dragover {
+    border-color: var(--accent);
+    background-color: var(--accent-glow);
+}
+
+/* ===== Risk Score Circle (SVG) ===== */
+.score-circle {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+
+.score-circle svg {
+    transform: rotate(-90deg);
+    width: 100%;
+    height: 100%;
+}
+
+.score-bg {
+    fill: none;
+    stroke: var(--border-color);
+    stroke-width: 8;
+}
+
+.score-fill {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-dasharray: 339.292;
+    stroke-dashoffset: 339.292;
+    transition: stroke-dashoffset 1.5s ease, stroke 0.5s ease;
+}
+
+.score-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.risk-score {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.risk-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+/* ===== Issue Items ===== */
+.issue-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    background-color: var(--bg-primary);
+    border-left: 3px solid var(--border-color);
+}
+
+.issue-item.issue-critical {
+    border-left-color: var(--danger);
+}
+
+.issue-item.issue-warning {
+    border-left-color: var(--warning);
+}
+
+.issue-item.issue-safe {
+    border-left-color: var(--safe);
+}
+
+.issue-icon {
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.issue-critical .issue-icon {
+    color: var(--danger);
+}
+
+.issue-warning .issue-icon {
+    color: var(--warning);
+}
+
+.issue-safe .issue-icon {
+    color: var(--safe);
+}
+
+/* ===== Alerts (result summary) ===== */
+.alert-high {
+    background-color: rgba(231, 76, 60, 0.1);
+    border: 1px solid rgba(231, 76, 60, 0.3);
+    color: var(--danger);
+    border-radius: 10px;
+}
+
+.alert-medium {
+    background-color: rgba(243, 156, 18, 0.1);
+    border: 1px solid rgba(243, 156, 18, 0.3);
+    color: var(--warning);
+    border-radius: 10px;
+}
+
+.alert-low {
+    background-color: rgba(46, 204, 113, 0.1);
+    border: 1px solid rgba(46, 204, 113, 0.3);
+    color: var(--safe);
+    border-radius: 10px;
+}
+
+/* ===== Text Helpers ===== */
+.text-accent {
+    color: var(--accent) !important;
+}
+
+/* ===== Section Headings (About page) ===== */
+.section-heading {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* ===== Step Cards (About page) ===== */
+.step-card {
+    position: relative;
+}
+
+.step-number {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--accent);
+    color: #000;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* ===== Training: Progress Bar ===== */
+.training-progress .progress-track {
+    height: 8px;
+    background-color: var(--bg-primary);
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+
+.training-progress .progress-fill {
+    height: 100%;
+    background-color: var(--accent);
+    border-radius: 4px;
+    transition: width 0.4s ease;
+    width: 0%;
+}
+
+/* ===== Training: Email Display ===== */
+.email-header {
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.9rem;
+}
+
+.email-body {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+/* ===== Training: Answer Buttons ===== */
+.btn-outline-danger {
+    color: var(--danger);
+    border: 2px solid var(--danger);
+    background: transparent;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.2s;
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--danger);
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(231, 76, 60, 0.2);
+}
+
+.btn-outline-success {
+    color: var(--safe);
+    border: 2px solid var(--safe);
+    background: transparent;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.2s;
+}
+
+.btn-outline-success:hover {
+    background-color: var(--safe);
+    color: #000;
+    box-shadow: 0 4px 20px rgba(46, 204, 113, 0.2);
+}
+
+/* ===== Training: Feedback ===== */
+.feedback-badge {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.feedback-correct {
+    background-color: rgba(46, 204, 113, 0.15);
+    color: var(--safe);
+}
+
+.feedback-wrong {
+    background-color: rgba(231, 76, 60, 0.15);
+    color: var(--danger);
+}
+
+/* (Training score circle now uses shared .score-circle SVG styles) */
+
+/* ===== Team Avatars (About page) ===== */
+.team-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* ===== Keyboard Keys ===== */
+kbd {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 0.85rem;
+    font-family: inherit;
+    color: var(--text-primary);
+}
+
+code {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 0.9em;
+    color: var(--accent);
+}
+
+/* ===== Footer ===== */
+footer {
+    border-top: 1px solid var(--border-color);
+    background-color: var(--bg-navbar);
+}
+
+/* ===== Spinner ===== */
+.spinner-border.text-accent {
+    color: var(--accent) !important;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+/* ===== Responsive Tweaks ===== */
+@media (max-width: 768px) {
+    .navbar-logo {
+        height: 100%;
+    }
+
+    .brand-name {
+        font-size: 1rem;
+    }
+
+    .brand-tagline {
+        font-size: 0.5rem;
+    }
+
+    .display-5 {
+        font-size: 1.75rem;
+    }
+
+    .score-circle {
+        width: 120px;
+        height: 120px;
+    }
+
+    .risk-score {
+        font-size: 1.8rem;
+    }
+
+    .card {
+        padding: 1rem !important;
+    }
+}

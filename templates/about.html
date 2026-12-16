@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% block title %}InboxGuard — About{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">About InboxGuard</h1>
+    <p class="lead text-muted">
+        AI-powered phishing detection to keep you safe online
+    </p>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+
+        <!-- What is InboxGuard? -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-shield-check me-2"></i> What is InboxGuard?
+            </h2>
+            <div class="card p-4">
+                <p class="mb-0">
+                    InboxGuard is an AI-powered phishing detection tool designed to help you
+                    identify suspicious emails before they cause harm. Simply paste an email's
+                    content or upload a screenshot, and our system will analyze it for common
+                    phishing indicators such as spoofed sender addresses, urgency tactics,
+                    suspicious links, and social engineering patterns. Whether you're a
+                    tech-savvy user or just getting started with email safety, InboxGuard
+                    provides clear, actionable insights to keep you protected.
+                </p>
+            </div>
+        </section>
+
+        <!-- Privacy -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-lock me-2"></i> Privacy
+            </h2>
+            <div class="card p-4">
+                <div class="row align-items-center">
+                    <div class="col-md-2 text-center mb-3 mb-md-0">
+                        <i class="bi bi-shield-lock display-3 text-accent"></i>
+                    </div>
+                    <div class="col-md-10">
+                        <p class="mb-2">
+                            Your privacy is our priority. InboxGuard is designed with a
+                            privacy-first approach:
+                        </p>
+                        <ul class="mb-0">
+                            <li><strong>No storage:</strong> We never store the emails you submit for analysis</li>
+                            <li><strong>Your choice:</strong> You decide what information to share — paste only the parts you're comfortable with</li>
+                            <li><strong>No tracking:</strong> We don't track your usage or build profiles</li>
+                            <li><strong>Transparent:</strong> Our analysis happens in real-time and data is discarded immediately after</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Who We Are -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-people me-2"></i> Who We Are
+            </h2>
+            <div class="card p-4">
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="team-avatar mx-auto">W</div>
+                            <h5 class="mt-2 mb-1">Wilhelm</h5>
+                            <small class="text-muted">Student</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="team-avatar mx-auto">T</div>
+                            <h5 class="mt-2 mb-1">Tage</h5>
+                            <small class="text-muted">Student</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="team-avatar mx-auto">J</div>
+                            <h5 class="mt-2 mb-1">Joachim</h5>
+                            <small class="text-muted">Student</small>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-muted text-center mb-0">
+                    We are students at <strong>Inland Norway University</strong>
+                    (Universitetet i Innlandet), studying a Bachelor's Degree in Artificial Intelligence
+                    — Development and Application. InboxGuard was created as part of our studies.
+                </p>
+            </div>
+        </section>
+
+        <!-- Disclaimer -->
+        <section class="mb-5">
+            <h2 class="section-heading mb-3">
+                <i class="bi bi-exclamation-triangle me-2"></i> Disclaimer
+            </h2>
+            <div class="card p-4">
+                <p class="mb-2">
+                    InboxGuard is an <strong>indicator tool only</strong>. While our AI analysis
+                    can help identify potential threats, it is not infallible. Always use your own
+                    judgement when evaluating emails.
+                </p>
+                <p class="mb-0">
+                    If you believe you have received a phishing email, report it to your email
+                    provider and avoid clicking any links or downloading attachments.
+                </p>
+            </div>
+        </section>
+
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+{% block title %}InboxGuard — Training{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">Train your phishing detection skills</h1>
+    <p class="lead text-muted">
+        Can you tell the difference between a phishing email and a real one?
+    </p>
+</div>
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+
+        <!-- Start Screen -->
+        <div id="trainingStart" class="card p-5 text-center">
+            <div class="mb-4">
+                <i class="bi bi-mortarboard display-1 text-accent"></i>
+            </div>
+            <h2 class="mb-3">Ready to Test Your Skills?</h2>
+            <p class="text-muted mb-2">
+                You'll be shown 10 emails. For each one, decide whether it's a
+                <strong class="text-danger">phishing</strong> email or a
+                <strong class="text-accent">real</strong> email.
+            </p>
+            <p class="text-muted mb-4">
+                After each answer, you'll get an AI-generated explanation. At the end, you'll see your total score.
+            </p>
+            <div class="mb-4" style="max-width: 300px; margin: 0 auto;">
+                <label for="playerName" class="form-label fw-semibold">
+                    <i class="bi bi-person me-1"></i> Your First Name
+                </label>
+                <input type="text" class="form-control text-center" id="playerName"
+                       placeholder="e.g. Joachim" maxlength="30">
+                <div class="form-text">Emails will be personalized with your name</div>
+            </div>
+            <button class="btn btn-accent btn-lg" id="startTrainingBtn">
+                <i class="bi bi-play-fill me-2"></i> Start Training
+            </button>
+        </div>
+
+        <!-- Quiz Section (hidden by default) -->
+        <div id="trainingQuiz" class="d-none">
+
+            <!-- Progress Bar -->
+            <div class="training-progress mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted fw-semibold" id="progressText">1 / 10</span>
+                    <span class="text-muted" id="progressPercent">0%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <!-- Email Card -->
+            <div class="card p-0 overflow-hidden mb-4">
+                <div class="email-header p-3">
+                    <div class="mb-1">
+                        <span class="text-muted">From:</span>
+                        <span class="fw-semibold ms-1" id="emailSender"></span>
+                    </div>
+                    <div>
+                        <span class="text-muted">Subject:</span>
+                        <span class="fw-semibold ms-1" id="emailSubject"></span>
+                    </div>
+                </div>
+                <div class="email-body p-4" id="emailBody"></div>
+            </div>
+
+            <!-- Answer Buttons -->
+            <div id="answerButtons" class="row g-3 mb-4">
+                <div class="col-6">
+                    <button class="btn btn-outline-danger btn-lg w-100" id="btnPhishing">
+                        <i class="bi bi-exclamation-triangle me-2"></i> Phishing
+                    </button>
+                </div>
+                <div class="col-6">
+                    <button class="btn btn-outline-success btn-lg w-100" id="btnReal">
+                        <i class="bi bi-check-circle me-2"></i> Real
+                    </button>
+                </div>
+            </div>
+
+            <!-- Feedback (hidden by default) -->
+            <div id="feedbackSection" class="d-none">
+                <div class="card p-4 mb-4">
+                    <div class="text-center mb-3">
+                        <span class="feedback-badge" id="feedbackBadge"></span>
+                    </div>
+                    <p class="text-muted mb-0" id="feedbackExplanation"></p>
+                </div>
+                <button class="btn btn-accent btn-lg w-100" id="nextEmailBtn">
+                    <i class="bi bi-arrow-right me-2"></i> Next Email
+                </button>
+            </div>
+
+            <!-- Loading spinner for AI explanation -->
+            <div id="feedbackLoading" class="text-center py-4 d-none">
+                <div class="spinner-border text-accent" role="status" style="width: 2rem; height: 2rem;">
+                    <span class="visually-hidden">Loading...</span>
+                </div>
+                <p class="mt-2 text-muted">Getting AI explanation...</p>
+            </div>
+        </div>
+
+        <!-- Summary Section (hidden by default) -->
+        <div id="trainingSummary" class="d-none">
+            <div class="card p-5 text-center mb-4">
+                <h2 class="mb-3">Training Complete!</h2>
+                <div class="score-circle mx-auto mb-3" id="summaryScoreCircle">
+                    <svg viewBox="0 0 120 120">
+                        <circle class="score-bg" cx="60" cy="60" r="54" />
+                        <circle class="score-fill" cx="60" cy="60" r="54" id="trainingScoreFill" />
+                    </svg>
+                    <div class="score-text">
+                        <span class="risk-score" id="summaryScoreValue">0</span>
+                        <span class="risk-label">out of <span id="summaryScoreTotal">10</span></span>
+                    </div>
+                </div>
+                <p class="text-muted" id="summaryPercent"></p>
+            </div>
+
+            <!-- Answer Details -->
+            <div id="summaryDetails"></div>
+
+            <button class="btn btn-accent btn-lg w-100 mt-4" id="restartBtn">
+                <i class="bi bi-arrow-repeat me-2"></i> Try Again
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/training.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% block title %}InboxGuard — Scanner{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">Check your email for phishing</h1>
+    <p class="lead text-muted">
+        Paste an email or upload a screenshot and let our AI analyze it
+    </p>
+</div>
+
+<!-- Scanner Form -->
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card p-4">
+            <form id="scannerForm">
+
+                <!-- Sender Address -->
+                <div class="mb-4">
+                    <label for="senderInput" class="form-label fw-semibold">
+                        <i class="bi bi-envelope me-1"></i> Sender Address
+                    </label>
+                    <input type="text" class="form-control" id="senderInput" name="sender"
+                           placeholder="e.g. support@suspicious-domain.com">
+                    <div class="form-text">
+                        Click on the sender name in your email to see the actual address
+                    </div>
+                </div>
+
+                <!-- Email Body -->
+                <div class="mb-4">
+                    <label for="bodyInput" class="form-label fw-semibold">
+                        <i class="bi bi-card-text me-1"></i> Email Text
+                    </label>
+                    <textarea class="form-control" id="bodyInput" name="body" rows="8"
+                              placeholder="Paste the email content here..."></textarea>
+                </div>
+
+                <!-- Screenshot Upload -->
+                <div class="mb-4">
+                    <label class="form-label fw-semibold">
+                        <i class="bi bi-image me-1"></i> Screenshot (optional)
+                    </label>
+                    <div class="upload-zone" id="uploadZone">
+                        <input type="file" class="d-none" id="fileInput" name="image"
+                               accept="image/png, image/jpeg, image/webp">
+                        <div id="uploadPlaceholder">
+                            <i class="bi bi-cloud-arrow-up display-4 text-accent"></i>
+                            <p class="mt-2 mb-0">Drag & drop, <span class="text-accent">browse</span>, or press <strong>Ctrl+V</strong> to paste</p>
+                            <small class="text-muted">PNG, JPG or WEBP up to 5MB</small>
+                        </div>
+                        <!-- Preview shown after upload -->
+                        <div id="uploadPreview" class="d-none">
+                            <img id="previewImg" src="" alt="Preview" class="img-fluid rounded" style="max-height: 200px;">
+                            <button type="button" class="btn btn-sm btn-outline-danger mt-2" id="removeImage">
+                                <i class="bi bi-x-lg me-1"></i> Remove
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analyze Button -->
+                <button type="submit" class="btn btn-accent btn-lg w-100" id="analyzeBtn">
+                    <i class="bi bi-search me-2"></i> Analyze
+                </button>
+
+            </form>
+        </div>
+
+        <!-- Loading Spinner (hidden by default) -->
+        <div id="loadingSpinner" class="text-center py-5 d-none">
+            <div class="spinner-border text-accent" role="status" style="width: 3rem; height: 3rem;">
+                <span class="visually-hidden">Analyzing...</span>
+            </div>
+            <p class="mt-3 text-muted">Analyzing email for phishing indicators...</p>
+        </div>
+
+        <!-- Results Section (hidden by default) -->
+        <div id="resultSection" class="d-none mt-4">
+            <div class="card p-4">
+                <h3 class="mb-4 text-center">Analysis Result</h3>
+
+                <!-- Risk Score Circle (SVG) -->
+                <div class="text-center mb-4">
+                    <div class="score-circle mx-auto" id="riskCircle">
+                        <svg viewBox="0 0 120 120">
+                            <circle class="score-bg" cx="60" cy="60" r="54" />
+                            <circle class="score-fill" cx="60" cy="60" r="54" id="scoreFill" />
+                        </svg>
+                        <div class="score-text">
+                            <span class="risk-score" id="riskScore">0%</span>
+                            <span class="risk-label" id="riskLabel">Risk Score</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary -->
+                <div class="alert" id="resultSummary" role="alert">
+                    <!-- Filled by JavaScript -->
+                </div>
+
+                <!-- Issues List -->
+                <div id="issuesList" class="mt-3">
+                    <!-- Filled by JavaScript -->
+                </div>
+
+                <!-- Scan Again Button -->
+                <button class="btn btn-outline-accent btn-lg w-100 mt-4" id="scanAgainBtn">
+                    <i class="bi bi-arrow-repeat me-2"></i> Scan Another Email
+                </button>
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

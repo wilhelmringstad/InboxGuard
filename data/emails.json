@@ -1,0 +1,242 @@
+[
+  {
+    "subject": "Action Required: Unusual Sign-In Detected on Your Account",
+    "sender": "no-reply@accounts-security.microsoft.com",
+    "content": "Hi Fred,\n\nWe detected a sign-in to your Microsoft account from a new device.\n\nDevice: Chrome on Windows 11\nLocation: Berlin, Germany\nTime: March 26, 2026 at 14:32 UTC\nIP Address: 185.76.xx.xx\n\nIf this was you, you can safely ignore this email.\n\nIf this wasn't you, please review your recent activity and secure your account:\nhttps://account.microsoft.com/security\n\nFor your protection, we recommend enabling two-factor authentication if you haven't already.\n\nBest regards,\nMicrosoft Account Security Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Invoice from Adobe Creative Cloud - March 2026",
+    "sender": "billing@email.adobe.com",
+    "content": "Hi Fred,\n\nThank you for your continued subscription to Adobe Creative Cloud.\n\nInvoice Summary:\nInvoice Number: INV-2026-0384721\nBilling Period: March 1 - March 31, 2026\nPlan: Creative Cloud All Apps\nAmount: $54.99\nPayment Method: Visa ending in 8472\nStatus: Paid\n\nTo view your full invoice or manage your subscription, sign in to your Adobe account.\n\nIf you have any billing questions, visit our Help Center or contact support.\n\nThank you,\nAdobe Billing Team",
+    "label": "real"
+  },
+  {
+    "subject": "Scheduled Maintenance: Brief Service Interruption Tonight",
+    "sender": "engineering@status.github.com",
+    "content": "Hi Fred,\n\nWe will be performing scheduled maintenance on our database infrastructure tonight.\n\nWindow: March 27, 2026 from 02:00 - 04:00 UTC\nExpected Impact: Intermittent delays on push/pull operations\nAffected Services: Git operations, Actions, Packages\n\nNo action is required on your part. All repositories and data will remain safe. You may experience brief delays during this window.\n\nWe'll post real-time updates on our status page: https://www.githubstatus.com\n\nThank you for your patience,\nGitHub Engineering Team",
+    "label": "real"
+  },
+  {
+    "subject": "Important: Verify Your Email to Continue Using Dropbox",
+    "sender": "no-reply@dropbox.com",
+    "content": "Hi Fred,\n\nWe recently updated our security policies and need to verify all active accounts. As part of this process, we require you to confirm your email address.\n\nIf you do not verify within 7 days, your account may be temporarily restricted until verification is complete.\n\nVerify your email address:\nhttps://dropbox.com.account-verify.net/confirm?token=eyJhbG\n\nIf you believe you received this email in error, you can contact our support team.\n\nBest,\nThe Dropbox Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Google Cloud Platform Billing Statement",
+    "sender": "billing-noreply@google.com",
+    "content": "Hi Fred,\n\nYour Google Cloud Platform billing statement for the period ending March 25, 2026 is now available.\n\nAccount: My Project (project-id: inbox-guard-prod)\nTotal Due: $12.47\nDue Date: April 10, 2026\n\nThis amount will be automatically charged to your payment method on file.\n\nTo review your billing details, visit the Google Cloud Console:\nhttps://console.cloud.google.com/billing\n\nIf you have questions about your bill, visit our billing support page.\n\nThanks,\nGoogle Cloud Billing",
+    "label": "real"
+  },
+  {
+    "subject": "Your Recent Purchase: Order Confirmation #AMZ-9038-4721",
+    "sender": "order-confirmation@amazon.com",
+    "content": "Hi Fred,\n\nThank you for your purchase! We're writing to confirm your recent order.\n\nOrder #AMZ-9038-4721\nItem: Sony WH-1000XM5 Wireless Headphones - Black\nQuantity: 1\nTotal: $278.00\nShipping: Free (Prime)\nEstimated Delivery: March 29-31, 2026\n\nIf you did not make this purchase, please review your account immediately by clicking below:\nhttps://amazon.com.order-secure.com/verify?oid=9038\n\nThank you for shopping with Amazon.",
+    "label": "phishing"
+  },
+  {
+    "subject": "Slack: New Device Login Notification",
+    "sender": "notification@slack.com",
+    "content": "Hi Fred,\n\nA new sign-in to your Slack account was detected.\n\nWorkspace: InboxGuard Dev Team\nDevice: Firefox on Ubuntu 24.04\nLocation: Oslo, Norway\nTime: March 27, 2026 at 09:15 AM CET\n\nIf this was you, no further action is needed.\n\nIf you don't recognize this activity, you can reset your password and review your active sessions in your account settings.\n\nThanks,\nSlack Security",
+    "label": "real"
+  },
+  {
+    "subject": "LinkedIn: Someone Viewed Your Profile",
+    "sender": "messages-noreply@linkedin.com",
+    "content": "Hi Fred,\n\nYou had 3 profile views this week, including a recruiter from a company you might be interested in.\n\nSee who viewed your profile and explore new opportunities:\nhttps://linkedin.com.profile-insights.net/views?ref=weekly\n\nMake sure your profile is up to date to make the best impression on potential employers.\n\nGood luck,\nThe LinkedIn Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Weekly GitHub Activity Summary",
+    "sender": "noreply@github.com",
+    "content": "Here's your weekly summary for March 20 - March 27, 2026.\n\nRepositories you contributed to:\n- Bing291985/inboxguard: 5 commits, 2 pull requests merged\n- Bing291985/dotfiles: 1 commit\n\nStars received: 2 new stars on inboxguard\nIssues closed: 3\n\nKeep up the great work!\n\nThe GitHub Team\n\nYou're receiving this because you opted in to weekly digest emails. Manage your notification preferences in Settings > Emails.",
+    "label": "real"
+  },
+  {
+    "subject": "PayPal: You've Received a Payment of $430.00",
+    "sender": "service@paypal.com",
+    "content": "Hi Fred,\n\nYou've received a payment of $430.00 USD from Michael R. Thompson (m.thompson@outlook.com).\n\nTransaction ID: 4WJ83920KP594831N\nDate: March 26, 2026\nNote from sender: \"Payment for freelance work - March\"\n\nThis payment is currently pending and will be available in your balance within 24 hours. If you do not recognize this transaction, please report it here:\nhttps://paypal.com.transaction-review.net/dispute?txn=4WJ83920\n\nThank you for using PayPal.",
+    "label": "phishing"
+  },
+  {
+    "subject": "Notion: Your Workspace Export is Ready",
+    "sender": "notify@mail.notion.so",
+    "content": "Hi Fred,\n\nThe export you requested for your workspace \"InboxGuard Docs\" is ready for download.\n\nFormat: Markdown & CSV\nSize: 14.2 MB\nPages exported: 47\n\nYour download link will expire in 7 days. You can access it from Settings & Members > Settings > Export in your Notion workspace.\n\nIf you didn't request this export, you can safely ignore this email or change your password as a precaution.\n\nThanks,\nThe Notion Team",
+    "label": "real"
+  },
+  {
+    "subject": "Your Apple ID Was Used to Sign In to a New Device",
+    "sender": "noreply@apple.com",
+    "content": "Hi Fred,\n\nYour Apple ID (j.helland@icloud.com) was used to sign in to a new device.\n\nDevice: MacBook Air\nLocation: Stockholm, Sweden\nDate & Time: March 27, 2026, 08:20 AM CET\n\nIf you recently signed in to a new device, you can disregard this notification.\n\nIf you believe someone else has accessed your account, go to appleid.apple.com immediately to update your password and review your account security settings.\n\nWe recommend keeping two-factor authentication enabled at all times.\n\nApple Support\nhttps://appleid-secure.com/verify?session=abc123",
+    "label": "phishing"
+  },
+  {
+    "subject": "Reminder: Your Domain Renewal is Coming Up",
+    "sender": "billing@namecheap.com",
+    "content": "Hi Fred,\n\nThis is a friendly reminder that the following domain is due for renewal:\n\nDomain: inboxguard.com\nExpiration Date: April 15, 2026\nRenewal Price: $13.98/year\n\nYour domain is currently set to auto-renew. Please make sure your payment method is up to date to avoid any interruption.\n\nManage your domains: https://ap.www.namecheap.com/Domains/DomainList\n\nThank you for choosing Namecheap!\nThe Namecheap Team",
+    "label": "real"
+  },
+  {
+    "subject": "Netflix: Problem with Your Payment Method",
+    "sender": "info@account.netflix.com",
+    "content": "Hi Fred,\n\nWe're having trouble processing your last payment for your Netflix subscription. Your current payment method (Mastercard ending in 5531) was declined by your bank.\n\nTo avoid any interruption to your service, please update your payment information within 48 hours.\n\nUpdate your payment method:\nhttps://netflix.com.billing-update.com/payment?acct=NF8832\n\nIf your payment details are already correct, please contact your bank for more information.\n\nWe're here to help if you need it.\n\nThe Netflix Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "VS Code: February 2026 Update (v1.98)",
+    "sender": "updates@code.visualstudio.com",
+    "content": "Hi Fred,\n\nVisual Studio Code version 1.98 is now available. Here are some highlights:\n\nNew Features:\n- Improved AI-assisted code completions\n- Native support for Python 3.13\n- Enhanced remote development experience\n- Faster startup time on Linux\n\nBug Fixes:\n- Fixed terminal rendering issue on Wayland\n- Resolved git integration memory leak\n- Fixed extension search performance\n\nUpdate now through the built-in update mechanism or download from https://code.visualstudio.com\n\nHappy coding!\nThe VS Code Team",
+    "label": "real"
+  },
+  {
+    "subject": "DocuSign: Please Review and Sign Your Document",
+    "sender": "dse@docusign.net",
+    "content": "Hi Fred,\n\nJohn Anderson has sent you a document to review and sign.\n\nDocument: Consulting Agreement - Q2 2026\nSender: John Anderson (j.anderson@innovatetech.com)\nMessage: \"Hi, please review and sign the updated consulting agreement at your earliest convenience. Let me know if you have any questions.\"\n\nReview and sign the document:\nhttps://docusign.net.signing-portal.com/document?env=prod&id=8a3b2c\n\nThis document expires on April 3, 2026.\n\nPowered by DocuSign",
+    "label": "phishing"
+  },
+  {
+    "subject": "Your Uber Eats Order Has Been Delivered",
+    "sender": "uber.us@uber.com",
+    "content": "Your order has been delivered!\n\nRestaurant: Sushi Palace\nOrder Total: $34.50\nDelivery Fee: $2.99\nTip: $5.00\nTotal Charged: $42.49\nPayment: Visa ending in 4829\n\nDelivered to: Home\nTime: March 27, 2026 at 7:42 PM\n\nRate your order in the Uber Eats app.\n\nHaving issues with your order? Get help in the app under Your Orders.\n\nThanks for ordering with Uber Eats!",
+    "label": "real"
+  },
+  {
+    "subject": "IT Department: Required Security Update for Your Workstation",
+    "sender": "it-security@company-helpdesk.com",
+    "content": "Hi Fred,\n\nAs part of our quarterly security compliance review, all employees are required to update their workstation credentials.\n\nThis update is mandatory and must be completed by March 31, 2026. Failure to comply may result in temporary suspension of your network access.\n\nPlease click the link below to verify your current credentials and complete the update:\nhttps://company-helpdesk.com/credential-update?dept=all\n\nIf you have any questions, please contact the IT Help Desk at extension 4500.\n\nBest regards,\nIT Security Department",
+    "label": "phishing"
+  },
+  {
+    "subject": "Spotify: Your Premium Plan Has Been Renewed",
+    "sender": "no-reply@spotify.com",
+    "content": "Hi Fred,\n\nThanks for being a Spotify Premium subscriber! Your plan has been automatically renewed.\n\nPlan: Premium Individual\nBilling Period: March 27 - April 26, 2026\nAmount: $10.99\nPayment Method: PayPal (j.helland@gmail.com)\n\nYou can manage your subscription anytime at spotify.com/account.\n\nEnjoy your music!\nThe Spotify Team\n\nYou're receiving this email because you're a Spotify Premium subscriber. To stop receiving billing emails, update your notification preferences.",
+    "label": "real"
+  },
+  {
+    "subject": "Your DHL Shipment is Awaiting Customs Clearance",
+    "sender": "noreply@dhl.com",
+    "content": "Hi Fred,\n\nYour shipment with DHL Express is currently held at customs and requires additional documentation for clearance.\n\nTracking Number: 4839201748\nOrigin: Shenzhen, China\nDestination: Oslo, Norway\nStatus: Held at Customs\n\nTo proceed with clearance, please upload a copy of your purchase invoice and confirm the declared value. A small customs processing fee of EUR 3.50 may apply.\n\nComplete customs declaration:\nhttps://dhl.com.customs-clearance.net/upload?track=4839201748\n\nIf clearance is not completed within 5 business days, the shipment will be returned to the sender.\n\nDHL Express Customer Service",
+    "label": "phishing"
+  },
+  {
+    "subject": "Figma: You've Been Invited to a New Project",
+    "sender": "noreply@figma.com",
+    "content": "Hi Fred,\n\nSarah K. has invited you to collaborate on a project in Figma.\n\nProject: InboxGuard UI Redesign\nTeam: InboxGuard\nRole: Editor\n\nOpen the project in Figma to get started. You'll be able to view and edit all files in this project.\n\nOpen in Figma: https://www.figma.com/files/project/inboxguard-ui\n\nIf you weren't expecting this invitation, you can safely ignore it.\n\nHappy designing!\nThe Figma Team",
+    "label": "real"
+  },
+  {
+    "subject": "Zoom: Your Cloud Recording is Ready",
+    "sender": "no-reply@zoom.us",
+    "content": "Hi Fred,\n\nYour cloud recording is now available.\n\nMeeting: Weekly Team Standup\nDate: March 27, 2026\nDuration: 32 minutes\nHost: Wilhelm Hansen\n\nThe recording will be available for 30 days. You can access it from your Zoom account under Recordings.\n\nView Recording: https://zoom.us/rec/share/abc123\n\nTo manage your recording settings, go to Settings > Recording in the Zoom web portal.\n\nThank you,\nThe Zoom Team",
+    "label": "real"
+  },
+  {
+    "subject": "Stripe: Suspicious Activity Detected on Your Account",
+    "sender": "support@stripe.com",
+    "content": "Hi Fred,\n\nOur fraud detection system has flagged some unusual activity on your Stripe account associated with the email j.helland@gmail.com.\n\nWe've temporarily limited some features on your account while we investigate. To restore full access, please verify your identity and review recent transactions:\n\nhttps://dashboard.stripe.com.account-review.net/verify?acct=acct_1M\n\nIf you don't resolve this within 72 hours, payouts to your bank account will be paused until the review is complete.\n\nWe take account security seriously and appreciate your prompt attention.\n\nStripe Support Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "Grammarly: Your Weekly Writing Stats",
+    "sender": "weekly@grammarly.com",
+    "content": "Hi Joachim,\n\nHere's your writing summary for this week.\n\nWords checked: 4,832\nUnique words used: 671\nTop grammar corrections: comma usage, subject-verb agreement\nProductivity: You were more productive than 78% of Grammarly users this week\n\nTip of the week: Try using more active voice to make your writing clearer and more engaging.\n\nKeep it up!\nThe Grammarly Team\n\nManage email preferences: https://www.grammarly.com/settings/email",
+    "label": "real"
+  },
+  {
+    "subject": "Bank of America: Important Update to Your Account",
+    "sender": "alerts@bankofamerica.com",
+    "content": "Hi Fred,\n\nWe are writing to inform you that our system has detected a login attempt from an unrecognized device. As a security measure, we have placed a temporary hold on your account.\n\nTo restore access, please confirm your identity by reviewing your recent account activity:\nhttps://bankofamerica.com.secure-login.net/verify?ref=BOA2026\n\nFor your security, please do not share this link with anyone. This verification link expires in 24 hours.\n\nIf you need assistance, call us at 1-800-432-1000.\n\nSincerely,\nBank of America Security Center",
+    "label": "phishing"
+  },
+  {
+    "subject": "DigitalOcean: Your March Invoice",
+    "sender": "billing@digitalocean.com",
+    "content": "Hi Fred,\n\nYour DigitalOcean invoice for March 2026 is ready.\n\nAccount: InboxGuard Production\nInvoice #: DO-2026-03-88412\nTotal: $24.00\nStatus: Paid (auto-charged to Visa ending in 8472)\n\nBreakdown:\n- Droplet (s-2vcpu-4gb): $18.00\n- Managed Database (PostgreSQL): $6.00\n\nView your full invoice in the DigitalOcean Control Panel:\nhttps://cloud.digitalocean.com/account/billing\n\nThanks for building with DigitalOcean!",
+    "label": "real"
+  },
+  {
+    "subject": "Google Workspace: Your Storage is Almost Full",
+    "sender": "no-reply@google.com",
+    "content": "Hi Fred,\n\nYou've used 14.2 GB of your 15 GB Google Workspace storage.\n\nIf your storage is full, you won't be able to send or receive emails, upload files to Drive, or back up photos.\n\nWe recommend reviewing your storage to free up space, or consider upgrading to Google One for more storage.\n\nTo upgrade now at a special rate and avoid any disruption:\nhttps://google.com.storage-upgrade.net/plan?promo=SPRING26\n\nManage your storage: https://one.google.com/storage\n\nThe Google Workspace Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "GitLab: Pipeline #48291 Failed on main",
+    "sender": "gitlab@mg.gitlab.com",
+    "content": "Project: inboxguard / inboxguard-api\nBranch: main\nCommit: a3f8c21 \"Update API rate limiting middleware\"\n\nPipeline #48291 has failed.\n\nFailed job: test_integration (stage: test)\nError: AssertionError: Expected status 200, got 429\n\nDuration: 3 min 42 sec\n\nView pipeline: https://gitlab.com/inboxguard/inboxguard-api/-/pipelines/48291\n\nYou're receiving this because you authored the commit.\n\n---\nGitLab | Unsubscribe from pipeline notifications in User Settings > Notifications",
+    "label": "real"
+  },
+  {
+    "subject": "Your iCloud Storage Plan Has Been Upgraded",
+    "sender": "noreply@apple.com",
+    "content": "Hi Fred,\n\nYour iCloud storage plan has been successfully upgraded.\n\nPrevious Plan: 50 GB ($0.99/month)\nNew Plan: 2 TB ($9.99/month)\nEffective Date: March 27, 2026\nPayment Method: Visa ending in 3301\n\nIf you did not authorize this change, it's important that you act quickly. Review your account and cancel the upgrade if needed:\n\nhttps://appleid-icloud.com/manage-storage?plan=2tb\n\nIf you made this change, no further action is needed.\n\nApple Support",
+    "label": "phishing"
+  },
+  {
+    "subject": "npm: New Login from a Previously Unseen IP",
+    "sender": "support@npmjs.com",
+    "content": "Hi Bing291985,\n\nA new login to your npm account was detected from a previously unseen IP address.\n\nIP Address: 84.213.xx.xx\nLocation: Oslo, Norway\nTime: March 27, 2026 at 10:05 AM UTC\nClient: npm CLI v10.8.1\n\nIf this was you, no action is needed.\n\nIf you did not perform this login, immediately:\n1. Change your password at https://www.npmjs.com/settings/~/tokens\n2. Revoke any tokens you don't recognize\n3. Enable 2FA if not already enabled\n\nStay safe,\nnpm Security",
+    "label": "real"
+  },
+  {
+    "subject": "Your Subscription to The New York Times Has Lapsed",
+    "sender": "nytimes@email.newyorktimes.com",
+    "content": "Hi Fred,\n\nYour digital subscription to The New York Times has lapsed due to a payment issue.\n\nWe noticed your payment method was declined when we attempted to process your renewal. Your access to premium articles will be suspended within 48 hours unless we can resolve this.\n\nReactivate your subscription and enjoy uninterrupted access:\nhttps://myaccount.nytimes.com.reactivate-sub.net/renew\n\nAs a valued subscriber, we're offering you a special rate of $4/month for the next 12 months.\n\nDon't miss out on award-winning journalism.\n\nThe New York Times",
+    "label": "phishing"
+  },
+  {
+    "subject": "Jira: INBOX-247 Has Been Assigned to You",
+    "sender": "jira@inboxguard.atlassian.net",
+    "content": "Sarah Kim assigned INBOX-247 to you.\n\nTitle: Add rate limiting to /api/scan endpoint\nPriority: High\nSprint: Sprint 12 (March 24 - April 7)\nReporter: Sarah Kim\n\nDescription:\nWe need to add rate limiting to the scan endpoint to prevent API abuse. Suggested limit: 10 requests per minute per IP.\n\nAcceptance criteria:\n- Rate limit of 10 req/min per IP\n- Return 429 status when exceeded\n- Add X-RateLimit headers to response\n\nView issue: https://inboxguard.atlassian.net/browse/INBOX-247",
+    "label": "real"
+  },
+  {
+    "subject": "Amazon Web Services: Your Account Requires Immediate Attention",
+    "sender": "aws-billing@amazon.com",
+    "content": "Hi Fred,\n\nWe have detected unusual usage patterns on your AWS account that may indicate unauthorized access.\n\nAccount ID: 4832-9102-7744\nRegion: us-east-1\nAnomaly: 47 new EC2 instances launched in the past 2 hours\nEstimated charges: $2,340.00\n\nTo prevent further unauthorized charges, we strongly recommend reviewing your account activity immediately:\nhttps://aws.amazon.com.billing-alert.net/console?acct=4832\n\nIf this activity is expected, you can dismiss this alert. Otherwise, please secure your credentials.\n\nAmazon Web Services Billing",
+    "label": "phishing"
+  },
+  {
+    "subject": "Vercel: Deployment Successful for inboxguard",
+    "sender": "notifications@vercel.com",
+    "content": "Deployment completed successfully.\n\nProject: inboxguard\nEnvironment: Production\nURL: https://inboxguard.vercel.app\nBranch: main\nCommit: c49af12 \"Fix responsive layout on mobile\"\nBuild Time: 28s\n\nAll checks passed. Your changes are now live.\n\nView deployment details in your Vercel dashboard.\n\n---\nYou received this email because you have deployment notifications enabled. Manage your preferences in Project Settings > Notifications.",
+    "label": "real"
+  },
+  {
+    "subject": "Slack: Your Workspace Will Be Deactivated",
+    "sender": "billing@slack.com",
+    "content": "Hi Fred,\n\nWe noticed that the payment method on file for your Slack workspace (InboxGuard Dev Team) has failed. Your workspace is currently on the Pro plan.\n\nIf payment is not resolved within 5 days, your workspace will be downgraded to the free plan and message history beyond 90 days will become inaccessible.\n\nUpdate your billing information to avoid disruption:\nhttps://slack.com.workspace-billing.net/update?ws=inboxguard\n\nIf you've already resolved this, please disregard this notice.\n\nSlack Billing Team",
+    "label": "phishing"
+  },
+  {
+    "subject": "FedEx: Delivery Exception - Action Needed",
+    "sender": "tracking@fedex.com",
+    "content": "Hi Fred,\n\nWe were unable to deliver your package today due to an incomplete address.\n\nTracking Number: 7749 2039 8871\nOrigin: Los Angeles, CA\nDestination: Oslo, Norway\nStatus: Delivery Exception\n\nPlease update your delivery address and schedule a redelivery attempt. A redelivery surcharge of $4.95 applies.\n\nUpdate delivery details:\nhttps://fedex.com.delivery-update.net/redelivery?track=774920398871\n\nIf no action is taken within 3 business days, the package will be returned to the sender.\n\nFedEx Customer Care",
+    "label": "phishing"
+  },
+  {
+    "subject": "Canva: Your Design Has Been Shared",
+    "sender": "noreply@canva.com",
+    "content": "Hi Joachim,\n\nSarah K. has shared a design with you on Canva.\n\nDesign: InboxGuard Presentation - Final\nAccess: Can edit\n\nOpen the design in Canva to start collaborating.\n\nView design: https://www.canva.com/design/DAF1234567/edit\n\nIf you weren't expecting this, you can safely ignore this email.\n\nHappy designing!\nThe Canva Team",
+    "label": "real"
+  },
+  {
+    "subject": "Your Annual Credit Report is Ready for Review",
+    "sender": "alerts@experian.com",
+    "content": "Hi Fred,\n\nYour annual free credit report is now available for review. Under federal law, you are entitled to one free report per year from each credit bureau.\n\nWe've noticed some recent changes to your credit file that you should review, including a new hard inquiry and an updated account balance.\n\nReview your credit report now:\nhttps://experian.com.free-report.net/annual?id=CR2026\n\nMonitoring your credit regularly helps protect against identity theft and fraud.\n\nExperian Consumer Services\n\nThis is a one-time notification. You will not receive further emails unless you opt in.",
+    "label": "phishing"
+  },
+  {
+    "subject": "Todoist: Your Productivity Report for This Week",
+    "sender": "no-reply@todoist.com",
+    "content": "Hi Joachim,\n\nHere's your productivity report for the week of March 20-27, 2026.\n\nTasks completed: 23\nKarma points: 8,421 (up 142 from last week)\nMost productive day: Wednesday (8 tasks)\nGoal streak: 5 days\nTop project: InboxGuard (11 tasks completed)\n\nYou completed 15% more tasks than last week. Keep it up!\n\nView your full stats in the Todoist app.\n\nHave a productive week ahead!\nThe Todoist Team",
+    "label": "real"
+  },
+  {
+    "subject": "GitHub: Important Security Update for Your Account",
+    "sender": "security@github.com",
+    "content": "Hi Bing291985,\n\nAs part of our ongoing commitment to platform security, we are requiring all users to rotate their personal access tokens that were created before January 2026.\n\nTokens affected: 2 classic tokens\nDeadline: April 5, 2026\n\nAfter this date, older tokens will stop working. Please generate new tokens with the appropriate scopes:\nhttps://github.com.token-rotation.net/settings/tokens\n\nWe recommend switching to fine-grained personal access tokens for improved security.\n\nThank you for helping keep GitHub secure.\n\nGitHub Security Team",
+    "label": "phishing"
+  }
+]
